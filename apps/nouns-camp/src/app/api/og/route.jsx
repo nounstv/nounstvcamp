@@ -362,14 +362,14 @@ const ProposalStateTag = ({ state }) => {
     success: theme.colors.textPositiveContrast,
     error: theme.colors.textNegativeContrast,
     // TODO: warning: ...,
-    active: theme.colors.textPrimary,
+    active: theme.colors.textActiveContrast,
   };
 
   const backgroundByVariant = {
     success: theme.colors.textPositiveContrastBackgroundLight,
     error: theme.colors.textNegativeContrastBackgroundLight,
     // TODO: warning: ...,
-    active: theme.colors.textPrimaryBackgroundLight,
+    active: theme.colors.textActiveContrastBackgroundLight,
   };
 
   const backgroundColor =

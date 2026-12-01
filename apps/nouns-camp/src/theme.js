@@ -66,6 +66,10 @@ const themes = {
       textSpecialContrast: "#8d519d",
       textSpecialContrastBackgroundLight: "#f2dff7",
       textPrimaryBackgroundLight: "#fde3e8",
+      // tag de status "ao vivo" (proposta ONGOING, tópico ativo): azul para não
+      // confundir com o vermelho de DEFEATED/VETOED; elemento secundário, não foco
+      textActiveContrast: "#0b62c4",
+      textActiveContrastBackgroundLight: "#dcecff",
     },
   }),
   dark: withBrand(darkTheme, {
@@ -90,6 +94,8 @@ const themes = {
       textSpecialContrast: "#d388e6",
       textSpecialContrastBackgroundLight: "#3d2f40",
       textPrimaryBackgroundLight: "#3a2228",
+      textActiveContrast: "#6cb4ff",
+      textActiveContrastBackgroundLight: "#1c2c42",
     },
   }),
 };

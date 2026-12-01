@@ -23,8 +23,8 @@ const Tag = ({ variant, size = "normal", active, ...props }) => (
         textOverflow: "ellipsis",
         '&[data-size="large"]': { padding: "0.3em 0.5em" },
         '&[data-variant="active"]': {
-          color: t.colors.textPrimary,
-          background: t.colors.textPrimaryBackgroundLight,
+          color: t.colors.textActiveContrast,
+          background: t.colors.textActiveContrastBackgroundLight,
         },
         '&[data-variant="success"]': {
           color: t.colors.textPositiveContrast,
