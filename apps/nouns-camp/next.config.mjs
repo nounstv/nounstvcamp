@@ -114,7 +114,11 @@ export default withSerwist({
     return [
       {
         source: "/:path*",
-        headers: [{ key: "x-camp-build-id", value: BUILD_ID }],
+        headers: [
+          { key: "x-camp-build-id", value: BUILD_ID },
+          // noindex também em respostas sem HTML (OG images, API, sitemap)
+          { key: "X-Robots-Tag", value: "noindex, follow" },
+        ],
       },
     ];
   },

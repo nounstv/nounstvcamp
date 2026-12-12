@@ -48,6 +48,10 @@ export const metadata = {
   },
   description,
   alternates: { canonical: metaConfig.canonicalAppBasename },
+  // Camp fora do índice do Google (12/12/2026): as propostas espelhadas são
+  // texto duplicado do ecossistema Nouns e pesam como "low value content" no
+  // AdSense de nounstv.com. `follow` mantém os links rastreáveis.
+  robots: { index: false, follow: true },
   openGraph: {
     type: metaConfig.openGraphType,
     siteName: metaConfig.openGraphSiteName,
